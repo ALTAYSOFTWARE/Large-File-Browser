@@ -1,0 +1,13 @@
+C:\Users\sedat\source\repos\Büyük Dosya Bulucu\Büyük Dosya Bulucu\bin\Debug\Büyük Dosya Bulucu.exe.config
+C:\Users\sedat\source\repos\Büyük Dosya Bulucu\Büyük Dosya Bulucu\bin\Debug\Büyük Dosya Bulucu.exe
+C:\Users\sedat\source\repos\Büyük Dosya Bulucu\Büyük Dosya Bulucu\bin\Debug\Büyük Dosya Bulucu.pdb
+C:\Users\sedat\source\repos\Büyük Dosya Bulucu\Büyük Dosya Bulucu\bin\Debug\Büyük Dosya Bulucu.xml
+C:\Users\sedat\source\repos\Büyük Dosya Bulucu\Büyük Dosya Bulucu\obj\Debug\Büyük Dosya Bulucu.vbproj.AssemblyReference.cache
+C:\Users\sedat\source\repos\Büyük Dosya Bulucu\Büyük Dosya Bulucu\obj\Debug\Büyük_Dosya_Bulucu.Form1.resources
+C:\Users\sedat\source\repos\Büyük Dosya Bulucu\Büyük Dosya Bulucu\obj\Debug\Büyük_Dosya_Bulucu.Resources.resources
+C:\Users\sedat\source\repos\Büyük Dosya Bulucu\Büyük Dosya Bulucu\obj\Debug\Büyük_Dosya_Bulucu.SettingsForm.resources
+C:\Users\sedat\source\repos\Büyük Dosya Bulucu\Büyük Dosya Bulucu\obj\Debug\Büyük Dosya Bulucu.vbproj.GenerateResource.cache
+C:\Users\sedat\source\repos\Büyük Dosya Bulucu\Büyük Dosya Bulucu\obj\Debug\Büyük Dosya Bulucu.vbproj.CoreCompileInputs.cache
+C:\Users\sedat\source\repos\Büyük Dosya Bulucu\Büyük Dosya Bulucu\obj\Debug\Büyük Dosya Bulucu.exe
+C:\Users\sedat\source\repos\Büyük Dosya Bulucu\Büyük Dosya Bulucu\obj\Debug\Büyük Dosya Bulucu.xml
+C:\Users\sedat\source\repos\Büyük Dosya Bulucu\Büyük Dosya Bulucu\obj\Debug\Büyük Dosya Bulucu.pdb
